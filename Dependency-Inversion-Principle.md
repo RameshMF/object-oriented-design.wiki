@@ -254,3 +254,4 @@ public class H2DataSource implements DataSource {
     }
 }
 ```
+Note that from above code example, CustomerDaoImpl class depends on DataSource interface not the concrete class. Now due to abstraction Client can change implementation at any time. For example, now client using MySQL and in future client might interested use Oracle then simply provide the Oracle implementation as Constructor to CustomerDaoImpl.  
