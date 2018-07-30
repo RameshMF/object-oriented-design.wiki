@@ -8,7 +8,8 @@ Abstractions should not depend on details. Details should depend on abstractions
 * Design by contract.
 * Every dependency in the design should target an interface or an abstract class. No dependency should target a concrete class.
 * Factories and Abstract Factories can be used as dependency frameworks, but there are specialized frameworks for that such as Spring IOC (Inversion of Control Container).
-* Benefits
+
+### Benefits
 * Loose Coupling - don't ask for dependency it will be provided to you by the framework. This has been very well implemented in Spring framework, the beauty of this design principle is that any class which is injected by DI framework is easy to test with the mock object and easier to maintain because object creation code is centralized in the framework and client code is not littered with that.
 # Dependency Inversion Principle Example
 Let's take an example of simple _Customer Management_ example.
