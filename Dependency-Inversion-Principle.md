@@ -15,7 +15,7 @@ Abstractions should not depend on details. Details should depend on abstractions
 Let's take an example of simple _Customer Management_ example.
 If you see the source code, we are connecting to MySQL and performing CRUD operations for the customer. The _MySQLDatasource_ class object is created using new keyword in _CustomerDaoImpl_. 
 
-Here _CustomerDaoImpl_ is hardly depended on _MySQLDatasource_ so if we want to switch MySQL to Oracle database then we need to change C_ustomerDaoImpl_ for Oracle database connection.
+Here _CustomerDaoImpl_ is hardly depended on _MySQLDatasource_ so if we want to switch _MySQL_ to _Oracle_ database then we need to change _CustomerDaoImpl_ for Oracle database connection.
 
 Let's see how this design principle provides the solution to avoid hard dependencies.
 ### Class Diagram
