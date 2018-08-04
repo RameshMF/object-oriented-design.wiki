@@ -52,15 +52,15 @@ Read more on [Single Responsibility Principle](http://www.javaguides.net/2018/02
 Read more on [Liskov's Substitution Principle ](http://www.javaguides.net/2018/02/liskov-substitution-principle.html)
 
 ## Interface Segregation Principle (ISP)
-Interface Segregation Principle stats that, a client should not implement an interface if it doesn't use that. 
-This happens mostly when one interface contains more than one functionality, and the client only needs one functionality and no other.Interface design is a tricky job because once you release your interface you can not change it without breaking all implementation. 
-Another benefit of this design principle in Java is, an interface has the disadvantage to implementing all method before any class can use it so having single functionality means less method to implement.
+* Interface Segregation Principle stats that, a client should not implement an interface if it doesn't use that. 
+* This happens mostly when one interface contains more than one functionality, and the client only needs one functionality and no other.Interface design is a tricky job because once you release your interface you can not change it without breaking all implementation. 
+* Another benefit of this design principle in Java is, an interface has the disadvantage to implementing all method before any class can use it so having single functionality means less method to implement.
 
 Read more on [Interface Segregation Principle](http://www.javaguides.net/2018/02/interface-segregation-principle.html)
 
 ## Dependency Injection or Inversion Principle
-Don't ask for dependency it will be provided to you by framework. This has been very well implemented in Spring framework, the beauty of this design principle is that any class which is injected by DI framework is easy to test with the mock object and easier to maintain because object creation code is centralized in the framework and client code is not littered with that.
-There are multiple ways to implemented Dependency injection like using byte code instrumentation which some AOP (Aspect Oriented programming) framework like AspectJ does or by using proxies just like used in Spring. See this example of IOC and DI design pattern to learn more about this SOLID design principle.
+* Don't ask for dependency it will be provided to you by framework. This has been very well implemented in Spring framework, the beauty of this design principle is that any class which is injected by DI framework is easy to test with the mock object and easier to maintain because object creation code is centralized in the framework and client code is not littered with that.
+* There are multiple ways to implemented Dependency injection like using byte code instrumentation which some AOP (Aspect Oriented programming) framework like AspectJ does or by using proxies just like used in Spring. See this example of IOC and DI design pattern to learn more about this SOLID design principle.
 
 Read more on [Dependency Injection or Inversion Principle](http://www.javaguides.net/2018/02/dependency-inversion-principle.html)                             
 
@@ -72,4 +72,5 @@ Read more on [Dependency Injection or Inversion Principle](http://www.javaguides
 * Liskov's Substitution Principle
 
 ## References  
-Head First Object Oriented Analysis and Design
+* [Object Oriented Design in Java](http://www.javaguides.net/p/object-oriented-design.html)
+* Head First Object Oriented Analysis and Design
