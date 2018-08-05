@@ -14,6 +14,7 @@ Abstraction means hiding lower-level details and exposing only the essential and
 * For example phone call, we don't know the internal processing. In java, we use abstract class and interface to achieve abstraction.
 * We never buy a "device", but always buy something more specific: iPhone, GSII, Nokia 3310 etc Here, iPhone, GSII, and N3310 are concrete things, the device is abstract.
 
+Read more on [Abstraction in Java with Example](http://www.javaguides.net/2018/08/abstraction-in-java-with-example.html)
 ## 2. Encapsulation
 ### Intent
 
@@ -24,7 +25,8 @@ In OOP, data and functions operating on that data are combined together to form 
 
 * Capsule, it is wrapped with different medicines.
 * A java class is the example of encapsulation. Java bean is the fully encapsulated class because all the data members are private here.
-* Read More
+
+Read more on [Encapsulation in Java with Example](http://www.javaguides.net/2018/08/encapsulation-in-java-with-example.html)
 
 ## 3. Inheritance
 ### Intent
@@ -39,6 +41,8 @@ Inheritance is a reusability mechanism in object-oriented programming in which t
 
 When we say that a class B is inherited from another class A, then class B is referred to as a derived class (or subclass) and class A is called as a base class (or superclass). By inheritance, the derived class receives the behavior of the base class, such that all the visible member methods and variables of the base class are available in the derived class. Apart from the inherited behavior, the derived class specializes its behavior by adding to or overriding base class behavior.
 
+Read more on [Inheritance in Java with Example](http://www.javaguides.net/2018/08/inheritance-in-java-with-example.html)
+
 ## 4. Polymorphism
 ### Intent
 
@@ -46,6 +50,8 @@ When we say that a class B is inherited from another class A, then class B is re
 * Polymorphism allows you define one interface and have multiple implementations
 * We can create functions or reference variables which behaves differently in different programmatic context.
 * Polymorphism means many forms.
+
+Read more on [Polymorphism in Java with Example](http://www.javaguides.net/2018/08/polymorphism-in-java-with-example.html)
 
 ## 5. Association
 ### Intent
@@ -61,6 +67,8 @@ There are two forms of association
 * Composition
 * Aggregation
 
+Read more on [Association in Java with Example](http://www.javaguides.net/2018/08/association-in-java-with-example.html)
+
 ## 6. Composition
 ### Intent
 Composition is an association represents a part of a whole relationship where a part cannot exist without a whole. If a whole is deleted then all parts are deleted. It has a stronger relationship.
@@ -72,6 +80,7 @@ Key Points
 * For example, if order HAS-A line-items, then an order is a whole and line items are parts. If an order is deleted then all corresponding line items for that order should be deleted.
 * Favor Composition over Inheritance.
 
+Read more on [Composition in Java with Example](http://www.javaguides.net/2018/08/composition-in-java-with-example.html)
 
 ## 7. Aggregation
 ### Intent
@@ -80,6 +89,7 @@ Key Points
 * It is a specialized form of Association where all object has their own lifecycle but there is ownership. This represents “whole-part or a-part-of” relationship.
 * Let’s take an example of the relationship between Department and Teacher. A Teacher may belong to multiple departments. Hence Teacher is a part of multiple departments. But if we delete a Department, Teacher Object will not destroy.
 
+Read more on [Aggregation in Java with Example](http://www.javaguides.net/2018/08/aggregation-in-java-with-example.html)
 
 ## 8. Delegation
 ### Intent
@@ -95,6 +105,8 @@ Use the Delegation in order to achieve the following
 * Components that behave identically, but realize that this situation can change in the future.
 * If you need to use functionality in another class but you do not want to change that functionality then use delegation instead of inheritance.
 
+Read more on [Delegation in Java with Example](http://www.javaguides.net/2018/08/delegation-in-java-with-example.html)
+
 ## 9. Coupling
 ### Intent
 
@@ -109,6 +121,8 @@ Key Points
 * When one class is collaborating with another class then there exists tight-coupling between the two classes.
 * If one class wants to call the logic of a second class then they first class need an object of second class it means the first class create an object of second class.
 
+Read more on [Coupling in Java with Example](http://www.javaguides.net/2018/08/coupling-in-java-with-example.html)
+
 ## 10. Cohesion
 ### Intent
 
@@ -120,4 +134,28 @@ The term cohesion is used to indicate the degree to which a class has a single, 
 * The more focused a class is, the cohesiveness of that class is more.
 
 * The advantages of high cohesion is that such classes are much easier to maintain (and less frequently changed) than classes with low cohesion. Another benefit of high cohesion is that classes with a well-focused purpose tend to be more reusable than other classes.
+
+Read more on [Cohesion in Java with Example](http://www.javaguides.net/2018/08/cohesion-in-java-with-example.html)
+
+## Related Oops Posts
+
+* [Abstraction in Java with Example](http://www.javaguides.net/2018/08/abstraction-in-java-with-example.html)
+
+* [Encapsulation in Java with Example](http://www.javaguides.net/2018/08/encapsulation-in-java-with-example.html)
+
+* [Inheritance in Java with Example](http://www.javaguides.net/2018/08/inheritance-in-java-with-example.html)
+
+* [Polymorphism in Java with Example](http://www.javaguides.net/2018/08/polymorphism-in-java-with-example.html)
+
+* [Composition in Java with Example](http://www.javaguides.net/2018/08/composition-in-java-with-example.html)
+
+* [Aggregation in Java with Example](http://www.javaguides.net/2018/08/aggregation-in-java-with-example.html)
+
+* [Association in Java with Example](http://www.javaguides.net/2018/08/association-in-java-with-example.html)
+
+* [Cohesion in Java with Example](http://www.javaguides.net/2018/08/cohesion-in-java-with-example.html)
+
+* [Coupling in Java with Example](http://www.javaguides.net/2018/08/coupling-in-java-with-example.html)
+
+* [Delegation in Java with Example](http://www.javaguides.net/2018/08/delegation-in-java-with-example.html)
 
