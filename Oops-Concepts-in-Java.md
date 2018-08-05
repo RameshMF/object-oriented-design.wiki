@@ -3,28 +3,6 @@ As we all know Object Oriented Programming Concepts are very important. Without 
 
 In this post, I listed out important Oops Fundamental concepts.
 
-## Oops Concepts in Java
-
-* [Abstraction in Java with Example](http://www.javaguides.net/2018/08/abstraction-in-java-with-example.html)
-
-* [Encapsulation in Java with Example](http://www.javaguides.net/2018/08/encapsulation-in-java-with-example.html)
-
-* [Inheritance in Java with Example](http://www.javaguides.net/2018/08/inheritance-in-java-with-example.html)
-
-* [Polymorphism in Java with Example](http://www.javaguides.net/2018/08/polymorphism-in-java-with-example.html)
-
-* [Association in Java with Example](http://www.javaguides.net/2018/08/association-in-java-with-example.html)
-
-* [Aggregation in Java with Example](http://www.javaguides.net/2018/08/aggregation-in-java-with-example.html)
-
-* [Composition in Java with Example](http://www.javaguides.net/2018/08/composition-in-java-with-example.html)
-
-* [Delegation in Java with Example](http://www.javaguides.net/2018/08/delegation-in-java-with-example.html)
-
-* [Coupling in Java with Example](http://www.javaguides.net/2018/08/coupling-in-java-with-example.html)
-
-* [Cohesion in Java with Example](http://www.javaguides.net/2018/08/cohesion-in-java-with-example.html)
-
 ## 1. Abstraction
 ### Intent
 
