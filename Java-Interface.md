@@ -1,11 +1,72 @@
 As we know, In the Java programming language, an interface is a reference type, similar to a class, that can contain only constants, method signatures, default methods, static methods, private methods(since jdk 9) and nested types. Method bodies exist only for default methods, static methods and private methods. Interfaces cannot be instantiated—they can only be implemented by classes or extended by other interfaces.
 
+Using the keyword interface, you can fully abstract a class’ interface from its implementation.
+
+
 To compile and run examples from this article, you need to install JDK 8 or later.
 
+## Defining an Interface
+
+An interface is defined much like a class. This is a simplified general form of an interface:
+```java
+access interface name {
+return-type method-name1(parameter-list);
+return-type method-name2(parameter-list);
+type final-varname1 = value;
+type final-varname2 = value;
+//...
+return-type method-nameN(parameter-list);
+type final-varnameN = value;
+}
+```
+
+As the general form shows, variables can be declared inside of interface declarations.They are implicitly final and static, meaning they cannot be changed by the implementing class. They must also be initialized. All methods and variables are implicitly public. 
+Here is an example of an interface definition. It declares a simple interface that contains one method called callback( ) that takes a single integer parameter.
+```java
+interface Callback {
+     void callback(int param);
+}
+```
+## Implementing Interfaces
+
+Once an _interface_ has been defined, one or more classes can implement that interface. To implement an interface, include the _implements_ clause in a class definition, and then create the methods required by the interface. 
+
+The general form of a class that includes the implements clause looks like this:
+```java
+class classname [extends superclass] [implements interface [,interface...]] {
+// class-body
+}
+```
+If a class _implements_ more than one interface, the interfaces are separated with a comma.
+
+If a class implements two interfaces that declare the same method, then the same method will be used by clients of either interface. The methods that implement an interface must be declared public. Also, the type signature of the implementing method must match exactly the type signature specified in the interface definition.
+
+Here is a small example class that implements the Callback interface shown earlier:
+```javva
+class Client implements Callback {
+	// Implement Callback's interface
+	public void callback(int p) {
+		System.out.println("callback called with " + p);
+	}
+}
+```
+Notice that _callback( )_ is declared using the public access modifier. REMEMBER When you implement an interface method, it must be declared as _public_.
+
+It is both permissible and common for classes that implement interfaces to define additional members of their own. For example, the following version of _Client_ implements _callback( )_ and adds the method _nonIfaceMeth( )_:
+```java
+class Client implements Callback {
+	// Implement Callback's interface
+	public void callback(int p) {
+		System.out.println("callback called with " + p);
+	}
+
+	void nonIfaceMeth() {
+		System.out.println("Classes that implement interfaces " + 
+                "may also define other members, too.");
+	}
+}
+```
 ## Key Points about Interface
-* An interface in java is a blueprint of a class. It has static constants and abstract methods.
-* Since Java 8, we can have method body in an interface. But we need to make it default or static method.
-* Since Java 9, we can have private methods in an interface.
 * The interface is a mechanism to achieve abstraction. It represents the IS-A relationship.
 * By using interface, we can support multiple inheritance.
 * It can be also used to achieve loose coupling (coupling is degree of direct knowledge that one element has of another).
@@ -20,11 +81,8 @@ To compile and run examples from this article, you need to install JDK 8 or late
 The following is a list of rules for creating an interface, many of which you should recognize as adaptions of the rules for defining abstract classes.
 
 1. Interfaces cannot be instantiated directly.
-
 2. An interface is not required to have any methods.
-
 3. An interface may not be marked as final.
-
 4. All top-level interfaces are assumed to have public or default access, and they must include the abstract modifier in their definition. Therefore, marking an interface as private, protected, or final will trigger a compiler error, since this is incompatible with these assumptions.
 
 5. All non default methods in an interface are assumed to have the modifiers abstract and public in their definition. 
