@@ -74,7 +74,7 @@ class ACMEBicycle implements Bicycle {
     }
 }
 ```
-```
+
 ## Implementing Interfaces
 
 Once an _interface_ has been defined, one or more classes can implement that _interface_. To implement an interface, include the _implements_ clause in a class definition, and then create the methods required by the interface. 
