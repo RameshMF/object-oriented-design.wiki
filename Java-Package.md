@@ -119,3 +119,13 @@ java AccountBalance
 ```
 _AccountBalance_ must be qualified with its package name.
 
+## Summary
+* A java package is a group of similar types of classes, interfaces and sub-packages.
+* Java package is used to categorize the classes and interfaces, provides access protection and removes naming collision.
+* The package keyword is used to create a package. Package inside the package is called the subpackage.
+* If you import a package (package. ), subpackages will not be imported.*
+* To import subpackage, use import package.classname.
+* Use fully qualified name to access only the declared class of a package.
+* Sequence of the program must be package then import then class.
+* The standard of defining package is domain.company.package. eg - com.oracle.database
+* There can be only one public class in a java source file and it must be saved by the public class name.
