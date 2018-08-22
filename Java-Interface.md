@@ -22,11 +22,58 @@ type final-varnameN = value;
 
 As the general form shows, variables can be declared inside of interface declarations. They are implicitly _final_ and _static_, meaning they cannot be changed by the implementing class. They must also be initialized. All methods and variables are implicitly public.
 
-Here is an example of an interface definition. It declares a simple interface that contains one method called _callback( )_ that takes a single integer parameter.
+## Interface Simple Example
+
+An interface is a group of related methods with empty bodies. A bicycle's behavior, if specified as an interface, might appear as follows:
 ```java
-interface Callback {
-     void callback(int param);
+interface Bicycle {
+
+    //  wheel revolutions per minute
+    void changeCadence(int newValue);
+
+    void changeGear(int newValue);
+
+    void speedUp(int increment);
+
+    void applyBrakes(int decrement);
 }
+```
+To implement this interface, the name of your class would change (to a particular brand of bicycle, for example, such as ACMEBicycle), and you'd use the implements keyword in the class declaration:
+```java
+class ACMEBicycle implements Bicycle {
+
+    int cadence = 0;
+    int speed = 0;
+    int gear = 1;
+
+   // The compiler will now require that methods
+   // changeCadence, changeGear, speedUp, and applyBrakes
+   // all be implemented. Compilation will fail if those
+   // methods are missing from this class.
+
+    void changeCadence(int newValue) {
+         cadence = newValue;
+    }
+
+    void changeGear(int newValue) {
+         gear = newValue;
+    }
+
+    void speedUp(int increment) {
+         speed = speed + increment;   
+    }
+
+    void applyBrakes(int decrement) {
+         speed = speed - decrement;
+    }
+
+    void printStates() {
+         System.out.println("cadence:" +
+             cadence + " speed:" + 
+             speed + " gear:" + gear);
+    }
+}
+```
 ```
 ## Implementing Interfaces
 
@@ -104,6 +151,35 @@ public class Demonstration {
 ## Accessing Implementations Through Interface References
 You can declare variables as object references that use an interface rather than a class type. Any instance of any class that implements the declared interface can be referred to by such a variable. When you call a method through one of these references, the correct version will be called based on the actual instance of the interface being referred to. This is one of the key features of interfaces. The method to be executed is looked up dynamically at run time, allowing classes to be created later than the code which calls methods on them.
 
+In below example, interface A is used as reference type.
+```java
+interface A {
+	void meth1();
+
+	void meth2();
+}
+
+// This class must implement all of A interface
+class MyClass implements A {
+	public void meth1() {
+		System.out.println("Implement meth1().");
+	}
+
+	public void meth2() {
+		System.out.println("Implement meth2().");
+	}
+
+}
+
+public class IFExtend {
+	public static void main(String arg[]) {
+		// use A as reference type
+		A ob = new MyClass();
+		ob.meth1();
+		ob.meth2();
+	}
+}
+```
 From, above Ticket Booking Example, we have used TravelBooking interface as a reference type.
 ```java
 public class Demonstration {
@@ -136,7 +212,7 @@ Map<String, Integer> numberMapping = new HashMap<>();
 ```
 
 ## Nested Interfaces
-An interface can be declared a member of a class or another interface. Such an interface is called a _member interface_ or a _nested interface_. A nested interface can be declared as public,private, or protected. This differs from a top-level interface, which must either be declared as public or use the default access level, as previously described. When a nested interface is used outside of its enclosing scope, it must be qualified by the name of the class or interface of which it is a member. Thus, outside of the class or interface in which a nested interface is declared, its name must be fully qualified.
+An interface can be declared a member of a class or another interface. Such an interface is called a _member interface_ or a _nested interface_. A nested interface can be declared as public, private, or protected.
 
 Here is an example that demonstrates a nested interface:
 ```java
@@ -223,7 +299,6 @@ Implement meth2().
 Implement meth3().
 ```
 
-chain.
 ## Key Points about Interface
 * The interface is a mechanism to achieve abstraction. It represents the IS-A relationship.
 * By using interface, we can support multiple inheritance.
@@ -235,74 +310,7 @@ chain.
 * Marker interface are used to provide essential information to JVM, so that JVM may perform some useful operation.
 * An interface can have another interface i.e. known as nested interface.
 
-### Rules for creating an interface
-The following is a list of rules for creating an interface, many of which you should recognize as adaptions of the rules for defining abstract classes.
 
-1. Interfaces cannot be instantiated directly.
-2. An interface is not required to have any methods.
-3. An interface may not be marked as final.
-4. All top-level interfaces are assumed to have public or default access, and they must include the abstract modifier in their definition. Therefore, marking an interface as private, protected, or final will trigger a compiler error, since this is incompatible with these assumptions.
-
-5. All non default methods in an interface are assumed to have the modifiers abstract and public in their definition. 
-Therefore, marking a method as protected, or final will trigger compiler errors as these are incompatible with the abstract and public keywords. Note that from JDK 8, interface can have default, static and private methods in it.
-
-### There are two inheritance rules you should keep in mind when extending an interface
-1. An interface that extends another interface, as well as an abstract class that implements an interface, inherits all of the abstract methods as its own abstract methods.
-
-2. The first concrete class that implements an interface, or extends an abstract class that implements an interface, must provide an implementation for all of the inherited abstract methods.
-
-## Interface Simple Example
-
-An interface is a group of related methods with empty bodies. A bicycle's behavior, if specified as an interface, might appear as follows:
-```java
-interface Bicycle {
-
-    //  wheel revolutions per minute
-    void changeCadence(int newValue);
-
-    void changeGear(int newValue);
-
-    void speedUp(int increment);
-
-    void applyBrakes(int decrement);
-}
-```
-To implement this interface, the name of your class would change (to a particular brand of bicycle, for example, such as ACMEBicycle), and you'd use the implements keyword in the class declaration:
-```java
-class ACMEBicycle implements Bicycle {
-
-    int cadence = 0;
-    int speed = 0;
-    int gear = 1;
-
-   // The compiler will now require that methods
-   // changeCadence, changeGear, speedUp, and applyBrakes
-   // all be implemented. Compilation will fail if those
-   // methods are missing from this class.
-
-    void changeCadence(int newValue) {
-         cadence = newValue;
-    }
-
-    void changeGear(int newValue) {
-         gear = newValue;
-    }
-
-    void speedUp(int increment) {
-         speed = speed + increment;   
-    }
-
-    void applyBrakes(int decrement) {
-         speed = speed - decrement;
-    }
-
-    void printStates() {
-         System.out.println("cadence:" +
-             cadence + " speed:" + 
-             speed + " gear:" + gear);
-    }
-}
-```
 Let's understand the how to create and use default and static methods in interface with examples.
 ## Default Method in Interface
 ### Why Default Methods in Interfaces Are Needed
