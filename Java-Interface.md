@@ -5,6 +5,17 @@ Using the keyword interface, you can fully abstract a class’ interface from it
 
 To compile and run examples from this article, you need to install JDK 8 or later.
 
+## What will we learn?
+* Defining an Interface
+* Interface Simple Example
+* Implementing Interfaces
+* Accessing Implementations Through Interface References
+* Nested Interfaces
+* Interfaces Can Be Extended
+* Key Points about Interface
+* Default Method in Interface
+* Static Method in Interface
+
 ## Defining an Interface
 
 An interface is defined much like a class. This is a simplified general form of an interface:
